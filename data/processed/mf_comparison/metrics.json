@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "run_timestamp": "2026-12-03T01:45:54Z",
+  "run_timestamp": "2026-12-03T19:27:40Z",
   "common_start": "2025-08-28",
   "as_of_date": "2026-12-02",
   "funds": {
@@ -73,20 +73,6 @@
       "since_inception_return": 0.4375580385226012,
       "since_inception_cagr": 0.23796856773246988,
       "common_window_return": 0.30439509662689246
-    },
-    "Nippon Active Momentum": {
-      "category": "Active",
-      "official_name": "Nippon India Active Momentum Fund - Direct Plan - Growth Option",
-      "inception": "2025-03-03",
-      "latest_date": "2026-12-02",
-      "latest_nav": 13.5813,
-      "return_1m": 0.09349361116255106,
-      "return_3m": 0.026025927716668784,
-      "return_6m": 0.11220027515723285,
-      "return_ytd": 0.11184517523393178,
-      "since_inception_return": 0.36015663338374204,
-      "since_inception_cagr": 0.19222692920115136,
-      "common_window_return": 0.1863780497392491
     }
   }
 }
