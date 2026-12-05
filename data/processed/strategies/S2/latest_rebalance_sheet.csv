@@ -23,33 +23,33 @@ SELL,NSE:POWERINDIA,,below 200DEMA
 SELL,NSE:RRKABEL,,below 200DEMA
 SELL,NSE:SCHNEIDER,,below 200DEMA
 SELL,NSE:STARHEALTH,,no longer rankable (missing recent price data)
-HOLD,NSE:BHEL,9.75,"still eligible, rank within hold band"
-HOLD,NSE:J&KBANK,36.0,"still eligible, rank within hold band"
-HOLD,NSE:LAURUSLABS,3.0,"still eligible, rank within hold band"
-HOLD,NSE:MAHABANK,21.25,"still eligible, rank within hold band"
+HOLD,NSE:BHEL,9.0,"still eligible, rank within hold band"
+HOLD,NSE:J&KBANK,34.5,"still eligible, rank within hold band"
+HOLD,NSE:LAURUSLABS,3.75,"still eligible, rank within hold band"
+HOLD,NSE:MAHABANK,20.0,"still eligible, rank within hold band"
 HOLD,NSE:SYRMA,2.75,"still eligible, rank within hold band"
-HOLD,NSE:WELCORP,1.5,"still eligible, rank within hold band"
-BUY,NSE:MCX,10.5,rank 10.50 among best available
-BUY,NSE:MOTHERSON,13.0,rank 13.00 among best available
-BUY,NSE:SHYAMMETL,13.75,rank 13.75 among best available
-BUY,NSE:APOLLOHOSP,16.0,rank 16.00 among best available
-BUY,NSE:ZYDUSLIFE,19.25,rank 19.25 among best available
-BUY,NSE:LALPATHLAB,19.75,rank 19.75 among best available
-BUY,NSE:WOCKPHARMA,21.25,rank 21.25 among best available
-BUY,NSE:RBLBANK,21.75,rank 21.75 among best available
-BUY,NSE:ANGELONE,24.75,rank 24.75 among best available
-BUY,NSE:ABCAPITAL,25.25,rank 25.25 among best available
-BUY,NSE:SUNPHARMA,25.5,rank 25.50 among best available
-BUY,NSE:ADANIPORTS,26.0,rank 26.00 among best available
-BUY,NSE:GLENMARK,29.0,rank 29.00 among best available
-BUY,NSE:GESHIP,30.5,rank 30.50 among best available
-BUY,NSE:FINCABLES,32.0,rank 32.00 among best available
-BUY,NSE:ETERNAL,32.5,rank 32.50 among best available
-BUY,NSE:UNIONBANK,32.5,rank 32.50 among best available
+HOLD,NSE:WELCORP,1.25,"still eligible, rank within hold band"
+BUY,NSE:MCX,9.75,rank 9.75 among best available
+BUY,NSE:SHYAMMETL,13.0,rank 13.00 among best available
+BUY,NSE:MOTHERSON,14.25,rank 14.25 among best available
+BUY,NSE:APOLLOHOSP,16.75,rank 16.75 among best available
+BUY,NSE:WOCKPHARMA,20.25,rank 20.25 among best available
+BUY,NSE:LALPATHLAB,20.25,rank 20.25 among best available
+BUY,NSE:ZYDUSLIFE,20.5,rank 20.50 among best available
+BUY,NSE:RBLBANK,22.0,rank 22.00 among best available
+BUY,NSE:SUNPHARMA,26.0,rank 26.00 among best available
+BUY,NSE:ABCAPITAL,26.25,rank 26.25 among best available
+BUY,NSE:ANGELONE,26.5,rank 26.50 among best available
+BUY,NSE:ADANIPORTS,27.5,rank 27.50 among best available
+BUY,NSE:GLENMARK,30.75,rank 30.75 among best available
+BUY,NSE:FINCABLES,31.25,rank 31.25 among best available
+BUY,NSE:GESHIP,31.5,rank 31.50 among best available
+BUY,NSE:JSWINFRA,32.0,rank 32.00 among best available
 BUY,NSE:TVSMOTOR,34.25,rank 34.25 among best available
-BUY,NSE:JSWINFRA,34.5,rank 34.50 among best available
-BUY,NSE:KALYANKJIL,37.0,rank 37.00 among best available
-BUY,NSE:KARURVYSYA,37.5,rank 37.50 among best available
-BUY,NSE:IDFCFIRSTB,37.75,rank 37.75 among best available
-BUY,NSE:BAJAJ-AUTO,38.0,rank 38.00 among best available
-BUY,NSE:ABB,38.25,rank 38.25 among best available
+BUY,NSE:UNIONBANK,34.5,rank 34.50 among best available
+BUY,NSE:KALYANKJIL,34.75,rank 34.75 among best available
+BUY,NSE:KARURVYSYA,35.5,rank 35.50 among best available
+BUY,NSE:CGCL,36.25,rank 36.25 among best available
+BUY,NSE:ABB,36.25,rank 36.25 among best available
+BUY,NSE:ETERNAL,36.75,rank 36.75 among best available
+BUY,NSE:REDINGTON,38.0,rank 38.00 among best available
