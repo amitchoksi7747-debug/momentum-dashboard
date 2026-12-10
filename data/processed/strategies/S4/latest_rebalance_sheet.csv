@@ -16,13 +16,13 @@ SELL,NSE:POWERINDIA,,below 200DEMA
 SELL,NSE:RRKABEL,,below 200DEMA
 SELL,NSE:SANSERA,,no longer rankable (missing recent price data)
 SELL,NSE:SCHNEIDER,,below 200DEMA
+SELL,NSE:SHILPAMED,,no longer rankable (missing recent price data)
 SELL,NSE:TDPOWERSYS,,below 200DEMA
 SELL,NSE:THANGAMAYL,,below 200DEMA
 HOLD,NSE:APOLLO,24.5,"still eligible, rank within hold band"
 HOLD,NSE:BBOX,14.25,"still eligible, rank within hold band"
 HOLD,NSE:BHEL,11.75,"still eligible, rank within hold band"
 HOLD,NSE:CUPID,1.5,"still eligible, rank within hold band"
-HOLD,NSE:DIACABS,12.75,"still eligible, rank within hold band"
 HOLD,NSE:GRWRHITECH,4.25,"still eligible, rank within hold band"
 HOLD,NSE:LAURUSLABS,8.5,"still eligible, rank within hold band"
 HOLD,NSE:MAHABANK,23.25,"still eligible, rank within hold band"
@@ -30,6 +30,7 @@ HOLD,NSE:PARAS,13.75,"still eligible, rank within hold band"
 HOLD,NSE:SYRMA,4.25,"still eligible, rank within hold band"
 HOLD,NSE:WELCORP,2.75,"still eligible, rank within hold band"
 BUY,NSE:SKYGOLD,5.25,rank 5.25 among best available
+BUY,NSE:DIACABS,12.75,rank 12.75 among best available
 BUY,NSE:ICIL,15.0,rank 15.00 among best available
 BUY,NSE:APOLLOHOSP,19.5,rank 19.50 among best available
 BUY,NSE:MOTHERSON,20.25,rank 20.25 among best available
