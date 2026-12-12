@@ -1,55 +1,48 @@
 Action,Symbol,AvgRank,Reason
-SELL,NSE:ABSLAMC,,below 200DEMA
 SELL,NSE:ACMESOLAR,,no longer rankable (missing recent price data)
 SELL,NSE:ACUTAAS,,no longer rankable (missing recent price data)
-SELL,NSE:ADANIENSOL,,below 200DEMA
-SELL,NSE:ADANIGREEN,,below 200DEMA
-SELL,NSE:ADANIPOWER,,below 200DEMA
 SELL,NSE:ANANDRATHI,,no longer rankable (missing recent price data)
 SELL,NSE:APARINDS,,no longer rankable (missing recent price data)
-SELL,NSE:BSE,,no longer rankable (missing recent price data)
+SELL,NSE:BSE,,below 200DEMA
 SELL,NSE:CEMPRO,,no longer rankable (missing recent price data)
-SELL,NSE:CGPOWER,,below 200DEMA
-SELL,NSE:CUMMINSIND,,below 200DEMA
+SELL,NSE:CUMMINSIND,,no longer rankable (missing recent price data)
 SELL,NSE:DATAPATTNS,,no longer rankable (missing recent price data)
 SELL,NSE:FEDERALBNK,,no longer rankable (missing recent price data)
 SELL,NSE:GVT&D,,below 200DEMA
 SELL,NSE:HFCL,,no longer rankable (missing recent price data)
-SELL,NSE:HSCL,,below 200DEMA
-SELL,NSE:IDEA,,below 200DEMA
-SELL,NSE:LLOYDSME,,below 200DEMA
-SELL,NSE:POLYCAB,,below 200DEMA
-SELL,NSE:POWERINDIA,,below 200DEMA
-SELL,NSE:RRKABEL,,below 200DEMA
-SELL,NSE:SCHNEIDER,,below 200DEMA
+SELL,NSE:LLOYDSME,,no longer rankable (missing recent price data)
+SELL,NSE:MAHABANK,,below 200DEMA
+SELL,NSE:POLYCAB,,no longer rankable (missing recent price data)
+SELL,NSE:POWERINDIA,,no longer rankable (missing recent price data)
+SELL,NSE:SCHNEIDER,,no longer rankable (missing recent price data)
 SELL,NSE:STARHEALTH,,no longer rankable (missing recent price data)
-HOLD,NSE:BHEL,6.75,"still eligible, rank within hold band"
-HOLD,NSE:J&KBANK,32.0,"still eligible, rank within hold band"
-HOLD,NSE:LAURUSLABS,4.5,"still eligible, rank within hold band"
-HOLD,NSE:MAHABANK,15.0,"still eligible, rank within hold band"
-HOLD,NSE:SYRMA,2.5,"still eligible, rank within hold band"
-HOLD,NSE:WELCORP,1.75,"still eligible, rank within hold band"
-BUY,NSE:APOLLOHOSP,12.25,rank 12.25 among best available
-BUY,NSE:MOTHERSON,12.5,rank 12.50 among best available
-BUY,NSE:SHYAMMETL,14.5,rank 14.50 among best available
-BUY,NSE:ZYDUSLIFE,17.0,rank 17.00 among best available
-BUY,NSE:MCX,17.75,rank 17.75 among best available
-BUY,NSE:LALPATHLAB,18.5,rank 18.50 among best available
-BUY,NSE:RBLBANK,19.25,rank 19.25 among best available
-BUY,NSE:KARURVYSYA,19.5,rank 19.50 among best available
-BUY,NSE:WOCKPHARMA,20.5,rank 20.50 among best available
-BUY,NSE:ADANIPORTS,21.25,rank 21.25 among best available
-BUY,NSE:ABCAPITAL,21.25,rank 21.25 among best available
-BUY,NSE:SUNPHARMA,23.25,rank 23.25 among best available
-BUY,NSE:ANGELONE,23.75,rank 23.75 among best available
-BUY,NSE:GLENMARK,27.25,rank 27.25 among best available
-BUY,NSE:FINCABLES,30.25,rank 30.25 among best available
-BUY,NSE:GESHIP,30.5,rank 30.50 among best available
-BUY,NSE:JSWINFRA,33.25,rank 33.25 among best available
-BUY,NSE:UNIONBANK,34.0,rank 34.00 among best available
-BUY,NSE:ABB,35.25,rank 35.25 among best available
-BUY,NSE:ETERNAL,36.5,rank 36.50 among best available
-BUY,NSE:CGCL,36.75,rank 36.75 among best available
-BUY,NSE:KALYANKJIL,37.0,rank 37.00 among best available
-BUY,NSE:TVSMOTOR,37.5,rank 37.50 among best available
-BUY,NSE:BAJAJ-AUTO,37.5,rank 37.50 among best available
+HOLD,NSE:ABSLAMC,40.5,"still eligible, rank within hold band"
+HOLD,NSE:ADANIENSOL,7.75,"still eligible, rank within hold band"
+HOLD,NSE:ADANIGREEN,14.5,"still eligible, rank within hold band"
+HOLD,NSE:ADANIPOWER,26.25,"still eligible, rank within hold band"
+HOLD,NSE:BHEL,14.5,"still eligible, rank within hold band"
+HOLD,NSE:CGPOWER,27.0,"still eligible, rank within hold band"
+HOLD,NSE:HSCL,18.25,"still eligible, rank within hold band"
+HOLD,NSE:IDEA,20.0,"still eligible, rank within hold band"
+HOLD,NSE:J&KBANK,9.75,"still eligible, rank within hold band"
+HOLD,NSE:LAURUSLABS,3.5,"still eligible, rank within hold band"
+HOLD,NSE:RRKABEL,8.75,"still eligible, rank within hold band"
+HOLD,NSE:SYRMA,5.5,"still eligible, rank within hold band"
+HOLD,NSE:WELCORP,2.5,"still eligible, rank within hold band"
+BUY,NSE:JBCHEPHARM,4.25,rank 4.25 among best available
+BUY,NSE:OFSS,12.75,rank 12.75 among best available
+BUY,NSE:CGCL,15.0,rank 15.00 among best available
+BUY,NSE:APOLLOHOSP,19.75,rank 19.75 among best available
+BUY,NSE:ZYDUSLIFE,23.25,rank 23.25 among best available
+BUY,NSE:ADANIPORTS,26.0,rank 26.00 among best available
+BUY,NSE:ADANIENT,26.0,rank 26.00 among best available
+BUY,NSE:RBLBANK,26.25,rank 26.25 among best available
+BUY,NSE:SUNPHARMA,29.0,rank 29.00 among best available
+BUY,NSE:CCL,30.5,rank 30.50 among best available
+BUY,NSE:ABCAPITAL,30.75,rank 30.75 among best available
+BUY,NSE:LUPIN,30.75,rank 30.75 among best available
+BUY,NSE:BIOCON,31.75,rank 31.75 among best available
+BUY,NSE:BANDHANBNK,32.75,rank 32.75 among best available
+BUY,NSE:LALPATHLAB,33.25,rank 33.25 among best available
+BUY,NSE:SHYAMMETL,33.25,rank 33.25 among best available
+BUY,NSE:ZYDUSWELL,33.25,rank 33.25 among best available
