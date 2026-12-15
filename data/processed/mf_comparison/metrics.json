@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "run_timestamp": "2026-12-15T13:47:49Z",
+  "run_timestamp": "2026-12-15T22:45:52Z",
   "common_start": "2025-08-28",
-  "as_of_date": "2026-12-14",
+  "as_of_date": "2026-12-15",
   "funds": {
     "Axis Nifty500 Momentum50": {
       "category": "Index",
@@ -22,15 +22,15 @@
       "category": "Index",
       "official_name": "Edelweiss Nifty Midcap150 Momentum 50 Index Fund - Direct Plan - Growth",
       "inception": "2022-12-02",
-      "latest_date": "2026-12-14",
-      "latest_nav": 19.0224,
-      "return_1m": 0.007483674150340791,
-      "return_3m": 0.014089913157516065,
-      "return_6m": 0.03156673156076639,
-      "return_ytd": 0.037072575017445875,
-      "since_inception_return": 0.8718412973313392,
-      "since_inception_cagr": 0.16818798935839863,
-      "common_window_return": 0.07728639630302947
+      "latest_date": "2026-12-15",
+      "latest_nav": 19.0388,
+      "return_1m": 0.008352267611526853,
+      "return_3m": 0.04310760464606611,
+      "return_6m": 0.014191046429864906,
+      "return_ytd": 0.03796667829727829,
+      "since_inception_return": 0.8734550893489725,
+      "since_inception_cagr": 0.16831425217008777,
+      "common_window_return": 0.07821516958607289
     },
     "ICICI Pru Active Momentum": {
       "category": "Active",
@@ -64,29 +64,29 @@
       "category": "Active",
       "official_name": "Motilal Oswal Active Momentum Fund - Direct Plan - Growth",
       "inception": "2025-03-21",
-      "latest_date": "2026-12-14",
-      "latest_nav": 14.2929,
-      "return_1m": -0.016460112440734642,
-      "return_3m": -0.036834125138987095,
-      "return_6m": 0.0624005827523153,
-      "return_ytd": 0.16352846362370865,
-      "since_inception_return": 0.4271635263457447,
-      "since_inception_cagr": 0.22781671995613162,
-      "common_window_return": 0.2949634421461771
+      "latest_date": "2026-12-15",
+      "latest_nav": 14.3256,
+      "return_1m": -0.014209921484162669,
+      "return_3m": -0.007434403342363671,
+      "return_6m": 0.06066058061793389,
+      "return_ytd": 0.1661904413021711,
+      "since_inception_return": 0.43042866129467083,
+      "since_inception_cagr": 0.22903632051282585,
+      "common_window_return": 0.297926123236661
     },
     "Nippon Active Momentum": {
       "category": "Active",
       "official_name": "Nippon India Active Momentum Fund - Direct Plan - Growth Option",
       "inception": "2025-03-03",
-      "latest_date": "2026-12-14",
-      "latest_nav": 13.7674,
-      "return_1m": 0.03737360037373594,
-      "return_3m": 0.059862353538930435,
-      "return_6m": 0.11734772552043182,
-      "return_ytd": 0.12708041686109817,
-      "since_inception_return": 0.37879440366145567,
-      "since_inception_cagr": 0.19747811034312424,
-      "common_window_return": 0.20263459035439446
+      "latest_date": "2026-12-15",
+      "latest_nav": 13.7817,
+      "return_1m": 0.03845110538451113,
+      "return_3m": 0.08036687179085167,
+      "return_6m": 0.10030019001389179,
+      "return_ytd": 0.12825109904953713,
+      "since_inception_return": 0.38022653754093616,
+      "since_inception_cagr": 0.19784359023257325,
+      "common_window_return": 0.20388374957415034
     }
   }
 }
