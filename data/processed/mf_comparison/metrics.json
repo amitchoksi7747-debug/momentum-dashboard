@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "run_timestamp": "2026-12-17T21:56:40Z",
+  "run_timestamp": "2026-12-18T09:15:23Z",
   "common_start": "2025-08-28",
   "as_of_date": "2026-12-17",
   "funds": {
@@ -22,15 +22,15 @@
       "category": "Index",
       "official_name": "Edelweiss Nifty Midcap150 Momentum 50 Index Fund - Direct Plan - Growth",
       "inception": "2022-12-02",
-      "latest_date": "2026-12-16",
-      "latest_nav": 18.8582,
-      "return_1m": 0.010156090976291665,
-      "return_3m": 0.03376219007471648,
-      "return_6m": 0.002877032136608504,
-      "return_ytd": 0.028120638520586105,
-      "since_inception_return": 0.8556836967645438,
-      "since_inception_cagr": 0.16543715616230115,
-      "common_window_return": 0.06798733696914105
+      "latest_date": "2026-12-17",
+      "latest_nav": 19.0497,
+      "return_1m": 0.01906565453932707,
+      "return_3m": 0.03202301366300797,
+      "return_6m": 0.007718024947365176,
+      "return_ytd": 0.038560929867411,
+      "since_inception_return": 0.8745276706289855,
+      "since_inception_cagr": 0.1682334604090061,
+      "common_window_return": 0.07883246402419353
     },
     "ICICI Pru Active Momentum": {
       "category": "Active",
