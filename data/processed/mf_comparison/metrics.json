@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "run_timestamp": "2026-12-18T09:15:23Z",
+  "run_timestamp": "2026-12-18T21:47:31Z",
   "common_start": "2025-08-28",
-  "as_of_date": "2026-12-17",
+  "as_of_date": "2026-12-18",
   "funds": {
     "Axis Nifty500 Momentum50": {
       "category": "Index",
@@ -22,15 +22,15 @@
       "category": "Index",
       "official_name": "Edelweiss Nifty Midcap150 Momentum 50 Index Fund - Direct Plan - Growth",
       "inception": "2022-12-02",
-      "latest_date": "2026-12-17",
-      "latest_nav": 19.0497,
-      "return_1m": 0.01906565453932707,
-      "return_3m": 0.03202301366300797,
-      "return_6m": 0.007718024947365176,
-      "return_ytd": 0.038560929867411,
-      "since_inception_return": 0.8745276706289855,
-      "since_inception_cagr": 0.1682334604090061,
-      "common_window_return": 0.07883246402419353
+      "latest_date": "2026-12-18",
+      "latest_nav": 19.2061,
+      "return_1m": 0.04067644158349304,
+      "return_3m": 0.026010726954143193,
+      "return_6m": 0.012253868533119494,
+      "return_ytd": 0.04708762212142337,
+      "since_inception_return": 0.8899177359678816,
+      "since_inception_cagr": 0.17047479123698817,
+      "common_window_return": 0.08768978972346342
     },
     "ICICI Pru Active Momentum": {
       "category": "Active",
@@ -78,15 +78,15 @@
       "category": "Active",
       "official_name": "Nippon India Active Momentum Fund - Direct Plan - Growth Option",
       "inception": "2025-03-03",
-      "latest_date": "2026-12-17",
-      "latest_nav": 13.7697,
-      "return_1m": 0.03546371286123584,
-      "return_3m": 0.07081366503098985,
-      "return_6m": 0.08861710201758277,
-      "return_ytd": 0.12726870840189597,
-      "since_inception_return": 0.3790247468728407,
-      "since_inception_cagr": 0.19660020980294424,
-      "common_window_return": 0.20283550407505446
+      "latest_date": "2026-12-18",
+      "latest_nav": 13.8147,
+      "return_1m": 0.04700443366554241,
+      "return_3m": 0.05893039192389948,
+      "return_6m": 0.08821722279988653,
+      "return_ytd": 0.13095267333054994,
+      "since_inception_return": 0.38353146187819864,
+      "since_inception_cagr": 0.19845083953150144,
+      "common_window_return": 0.20676642469666406
     }
   }
 }
