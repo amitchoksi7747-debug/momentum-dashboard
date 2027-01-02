@@ -12,33 +12,33 @@ SELL,NSE:LUPIN,,below 200DEMA
 SELL,NSE:OFSS,,below 200DEMA
 SELL,NSE:SHRIRAMFIN,,below 200DEMA
 SELL,NSE:YESBANK,,below 200DEMA
-HOLD,NSE:ABB,18.5,"still eligible, rank within hold band"
-HOLD,NSE:ABCAPITAL,20.0,"still eligible, rank within hold band"
-HOLD,NSE:ADANIPORTS,16.5,"still eligible, rank within hold band"
-HOLD,NSE:APOLLOHOSP,4.5,"still eligible, rank within hold band"
-HOLD,NSE:BAJAJ-AUTO,15.5,"still eligible, rank within hold band"
-HOLD,NSE:BAJFINANCE,26.75,"still eligible, rank within hold band"
-HOLD,NSE:BHEL,6.25,"still eligible, rank within hold band"
-HOLD,NSE:BIOCON,21.25,"still eligible, rank within hold band"
-HOLD,NSE:CHOLAFIN,40.5,"still eligible, rank within hold band"
-HOLD,NSE:EXIDEIND,34.25,"still eligible, rank within hold band"
-HOLD,NSE:GLENMARK,16.25,"still eligible, rank within hold band"
-HOLD,NSE:GODREJPROP,51.75,"still eligible, rank within hold band"
-HOLD,NSE:JSWINFRA,27.25,"still eligible, rank within hold band"
-HOLD,NSE:LAURUSLABS,3.0,"still eligible, rank within hold band"
+HOLD,NSE:ABB,18.75,"still eligible, rank within hold band"
+HOLD,NSE:ABCAPITAL,17.5,"still eligible, rank within hold band"
+HOLD,NSE:ADANIPORTS,16.0,"still eligible, rank within hold band"
+HOLD,NSE:APOLLOHOSP,5.5,"still eligible, rank within hold band"
+HOLD,NSE:BAJAJ-AUTO,14.75,"still eligible, rank within hold band"
+HOLD,NSE:BAJFINANCE,25.75,"still eligible, rank within hold band"
+HOLD,NSE:BHEL,7.25,"still eligible, rank within hold band"
+HOLD,NSE:BIOCON,21.75,"still eligible, rank within hold band"
+HOLD,NSE:CHOLAFIN,39.25,"still eligible, rank within hold band"
+HOLD,NSE:EXIDEIND,32.75,"still eligible, rank within hold band"
+HOLD,NSE:GLENMARK,17.0,"still eligible, rank within hold band"
+HOLD,NSE:GODREJPROP,52.25,"still eligible, rank within hold band"
+HOLD,NSE:JSWINFRA,31.0,"still eligible, rank within hold band"
+HOLD,NSE:LAURUSLABS,4.75,"still eligible, rank within hold band"
 HOLD,NSE:MOTHERSON,8.0,"still eligible, rank within hold band"
-HOLD,NSE:SUNPHARMA,10.25,"still eligible, rank within hold band"
-HOLD,NSE:ZYDUSLIFE,7.5,"still eligible, rank within hold band"
-BUY,NSE:MCX,14.25,rank 14.25 among best available
-BUY,NSE:KALYANKJIL,16.25,rank 16.25 among best available
-BUY,NSE:ETERNAL,17.5,rank 17.50 among best available
-BUY,NSE:ENDURANCE,18.5,rank 18.50 among best available
-BUY,NSE:TVSMOTOR,19.25,rank 19.25 among best available
-BUY,NSE:MAHABANK,20.0,rank 20.00 among best available
-BUY,NSE:UNIONBANK,20.0,rank 20.00 among best available
-BUY,NSE:UNOMINDA,22.75,rank 22.75 among best available
-BUY,NSE:COFORGE,24.0,rank 24.00 among best available
-BUY,NSE:PETRONET,24.25,rank 24.25 among best available
-BUY,NSE:GLAXO,24.75,rank 24.75 among best available
-BUY,NSE:LODHA,25.5,rank 25.50 among best available
-BUY,NSE:PNB,27.5,rank 27.50 among best available
+HOLD,NSE:SUNPHARMA,8.75,"still eligible, rank within hold band"
+HOLD,NSE:ZYDUSLIFE,7.25,"still eligible, rank within hold band"
+BUY,NSE:MCX,12.75,rank 12.75 among best available
+BUY,NSE:KALYANKJIL,16.75,rank 16.75 among best available
+BUY,NSE:ETERNAL,17.0,rank 17.00 among best available
+BUY,NSE:MAHABANK,18.25,rank 18.25 among best available
+BUY,NSE:ENDURANCE,19.75,rank 19.75 among best available
+BUY,NSE:TVSMOTOR,19.75,rank 19.75 among best available
+BUY,NSE:UNIONBANK,20.25,rank 20.25 among best available
+BUY,NSE:UNOMINDA,23.0,rank 23.00 among best available
+BUY,NSE:COFORGE,23.5,rank 23.50 among best available
+BUY,NSE:PETRONET,25.5,rank 25.50 among best available
+BUY,NSE:GLAXO,25.5,rank 25.50 among best available
+BUY,NSE:LODHA,25.75,rank 25.75 among best available
+BUY,NSE:PNB,28.25,rank 28.25 among best available
